@@ -1,0 +1,40 @@
+/* Зразок, вказаний в завждання. Його ж і беремо за основу. */
+div > p {
+  background-color: yellow;
+}
+
+/* 10 елементів з різними фоновими кольорами */
+h1 {
+  background-color: red;
+}
+color .example-class {
+  background-color: blue;
+}
+
+#example-id {
+  background-color: green;
+}
+
+a[title="example-attr"] {
+  background-color: purple;
+}
+
+.parent1 > span {
+  background-color: orange;
+}
+
+.parent2 > p {
+  background-color: pink;
+}
+
+ul > li {
+  background-color: brown;
+}
+
+.content > p {
+  background-color: cyan;
+}
+
+.content-alt > .link {
+  background-color: magenta;
+}
